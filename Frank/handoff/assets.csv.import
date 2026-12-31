@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://d324vutrel8sf"
+
+[deps]
+
+files=["res://Frank/handoff/assets.width.translation", "res://Frank/handoff/assets.height.translation", "res://Frank/handoff/assets.alpha.translation", "res://Frank/handoff/assets.brief.translation", "res://Frank/handoff/assets.role.translation"]
+
+source_file="res://Frank/handoff/assets.csv"
+dest_files=["res://Frank/handoff/assets.width.translation", "res://Frank/handoff/assets.height.translation", "res://Frank/handoff/assets.alpha.translation", "res://Frank/handoff/assets.brief.translation", "res://Frank/handoff/assets.role.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

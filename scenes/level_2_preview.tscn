@@ -1,0 +1,323 @@
+[gd_scene format=3 uid="uid://djsylpv631be1"]
+
+[ext_resource type="Texture2D" uid="uid://do2u1botapv86" path="res://Frank/environment/bg_gameplay.png" id="1_460ub"]
+[ext_resource type="Texture2D" uid="uid://dbsg8x4y5tgwq" path="res://Frank/ui/result_panel.png" id="2_2ks31"]
+[ext_resource type="Script" uid="uid://cctvhvhurr0a7" path="res://scenes/level_2_preview.gd" id="2_862e8"]
+[ext_resource type="Texture2D" uid="uid://1vmd28bb060y" path="res://Frank/ui/header_ribbon.png" id="3_862e8"]
+[ext_resource type="Texture2D" uid="uid://bsy1ne8ipi7rl" path="res://Frank/extras/button_mint.png" id="4_greeh"]
+[ext_resource type="Texture2D" uid="uid://d1iirbsnpftsy" path="res://Frank/extras/button_mint_pressed.png" id="5_5f88x"]
+[ext_resource type="Texture2D" uid="uid://cvcmctbphw7m3" path="res://Frank/extras/button_mint_hover.png" id="6_orahy"]
+[ext_resource type="Texture2D" uid="uid://dt2r1rqbmxbqu" path="res://Frank/ui/button_disabled.png" id="7_pe16o"]
+[ext_resource type="Texture2D" uid="uid://bx1ki8vlhfo8e" path="res://Frank/extras/glyph_play.png" id="8_dlcrb"]
+[ext_resource type="Texture2D" uid="uid://bq1h017grc634" path="res://Frank/ui/button_normal.png" id="9_3euix"]
+[ext_resource type="Texture2D" uid="uid://ciqjgglyf8hdo" path="res://Frank/ui/button_pressed.png" id="10_ocm4t"]
+[ext_resource type="Texture2D" uid="uid://bhhlcuvx2s54f" path="res://Frank/ui/button_hover.png" id="11_jfi70"]
+[ext_resource type="Texture2D" uid="uid://cxde21hhppfnw" path="res://Frank/extras/glyph_home.png" id="12_6684s"]
+[ext_resource type="Texture2D" uid="uid://casvl316cm0vl" path="res://Frank/ui/heart_full.png" id="13_6b6bg"]
+[ext_resource type="PackedScene" uid="uid://kl0a8012urbb" path="res://bear_burger_3d.tscn" id="15_greeh"]
+
+[sub_resource type="SystemFont" id="SystemFont_1aans"]
+font_names = PackedStringArray("Cooper")
+subpixel_positioning = 0
+
+[sub_resource type="SystemFont" id="SystemFont_q0ron"]
+font_names = PackedStringArray("Arial Rounded MT")
+subpixel_positioning = 0
+
+[sub_resource type="SystemFont" id="SystemFont_tdlki"]
+font_names = PackedStringArray("Cooper")
+subpixel_positioning = 0
+
+[sub_resource type="SystemFont" id="SystemFont_hg84p"]
+font_names = PackedStringArray("Arial Rounded MT", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "")
+subpixel_positioning = 0
+
+[sub_resource type="SystemFont" id="SystemFont_v8pws"]
+font_names = PackedStringArray("Cooper")
+subpixel_positioning = 0
+
+[sub_resource type="SystemFont" id="SystemFont_rscm6"]
+font_names = PackedStringArray("Arial Rounded MT")
+subpixel_positioning = 0
+
+[sub_resource type="SystemFont" id="SystemFont_qd6x5"]
+font_names = PackedStringArray("Arial Rounded MT")
+subpixel_positioning = 0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_mjsa7"]
+content_margin_left = 25.0
+content_margin_right = 15.0
+texture = ExtResource("4_greeh")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_pjnwm"]
+texture = ExtResource("5_5f88x")
+texture_margin_left = 25.0
+texture_margin_right = 15.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8wl5p"]
+texture = ExtResource("6_orahy")
+texture_margin_left = 25.0
+texture_margin_right = 15.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_6abdm"]
+texture = ExtResource("7_pe16o")
+
+[sub_resource type="SystemFont" id="SystemFont_fr3u7"]
+font_names = PackedStringArray("Arial Rounded MT")
+subpixel_positioning = 0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_vejfd"]
+texture = ExtResource("9_3euix")
+texture_margin_left = 25.0
+texture_margin_right = 15.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_qbjc1"]
+texture = ExtResource("10_ocm4t")
+texture_margin_left = 25.0
+texture_margin_right = 15.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8f40t"]
+texture = ExtResource("11_jfi70")
+texture_margin_left = 25.0
+texture_margin_right = 15.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ax7ky"]
+texture = ExtResource("7_pe16o")
+
+[sub_resource type="SystemFont" id="SystemFont_ycj30"]
+font_names = PackedStringArray("Cooper", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "")
+subpixel_positioning = 0
+
+[node name="ResultPanel" type="TextureRect" unique_id=1015989475]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_460ub")
+script = ExtResource("2_862e8")
+
+[node name="Background" type="TextureRect" parent="." unique_id=163197059]
+layout_mode = 0
+offset_right = 1280.0
+offset_bottom = 720.0
+texture = ExtResource("1_460ub")
+
+[node name="CompletionPanel" type="TextureRect" parent="." unique_id=1547910975]
+layout_mode = 0
+offset_left = 205.0
+offset_top = 90.0
+offset_right = 1075.0
+offset_bottom = 640.0
+mouse_filter = 2
+texture = ExtResource("2_2ks31")
+expand_mode = 1
+
+[node name="HeaderRibbon" type="TextureRect" parent="." unique_id=2030486344]
+layout_mode = 0
+offset_left = 370.0
+offset_top = 40.0
+offset_right = 910.0
+offset_bottom = 145.0
+mouse_filter = 2
+texture = ExtResource("3_862e8")
+expand_mode = 1
+
+[node name="ResultTitle" type="Label" parent="." unique_id=1783981349]
+layout_mode = 0
+offset_left = 474.0
+offset_top = 58.0
+offset_right = 804.0
+offset_bottom = 104.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = SubResource("SystemFont_1aans")
+theme_override_font_sizes/font_size = 30
+text = "New Menu Unlocked!"
+horizontal_alignment = 1
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=912597646]
+visible = false
+layout_mode = 0
+offset_left = 292.0
+offset_top = 267.0
+offset_right = 592.0
+offset_bottom = 317.0
+theme_override_colors/font_color = Color(0.6666667, 0.45490196, 0.28235295, 1)
+theme_override_fonts/font = SubResource("SystemFont_q0ron")
+theme_override_font_sizes/font_size = 30
+text = "Score"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ScoreValue" type="Label" parent="." unique_id=1560888424]
+visible = false
+layout_mode = 0
+offset_left = 291.0
+offset_top = 315.0
+offset_right = 591.0
+offset_bottom = 365.0
+theme_override_colors/font_color = Color(0.6, 0.2901961, 0.047058824, 1)
+theme_override_fonts/font = SubResource("SystemFont_tdlki")
+theme_override_font_sizes/font_size = 40
+text = "100"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ResultLives" type="Label" parent="." unique_id=579815710]
+visible = false
+layout_mode = 0
+offset_left = 294.0
+offset_top = 372.0
+offset_right = 594.0
+offset_bottom = 422.0
+theme_override_colors/font_color = Color(0.6666667, 0.45882353, 0.28627452, 1)
+theme_override_fonts/font = SubResource("SystemFont_hg84p")
+theme_override_font_sizes/font_size = 26
+text = "Lives left"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RewardLabel" type="Label" parent="." unique_id=1744827204]
+layout_mode = 0
+offset_left = 411.0
+offset_top = 423.0
+offset_right = 911.0
+offset_bottom = 473.0
+theme_override_colors/font_color = Color(0.7647059, 0.40784314, 0.14509805, 1)
+theme_override_fonts/font = SubResource("SystemFont_v8pws")
+theme_override_font_sizes/font_size = 28
+text = "Cute Bear Burger"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RewardType" type="Label" parent="." unique_id=1612104833]
+layout_mode = 0
+offset_left = 409.0
+offset_top = 456.0
+offset_right = 909.0
+offset_bottom = 511.0
+theme_override_colors/font_color = Color(0.50980395, 0.22745098, 0.039215688, 1)
+theme_override_fonts/font = SubResource("SystemFont_rscm6")
+theme_override_font_sizes/font_size = 23
+text = "Level 2 – Coming Soon!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PlayAgainButton" type="Button" parent="." unique_id=592137093]
+visible = false
+layout_mode = 0
+offset_left = 318.0
+offset_top = 511.0
+offset_right = 568.0
+offset_bottom = 591.0
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0.15686275, 0.33333334, 0.1764706, 1)
+theme_override_constants/icon_max_width = 34
+theme_override_fonts/font = SubResource("SystemFont_qd6x5")
+theme_override_font_sizes/font_size = 26
+theme_override_styles/normal = SubResource("StyleBoxTexture_mjsa7")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_pjnwm")
+theme_override_styles/hover = SubResource("StyleBoxTexture_8wl5p")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_6abdm")
+text = "Play Again."
+icon = ExtResource("8_dlcrb")
+
+[node name="MainMenuButton" type="Button" parent="." unique_id=1898392303]
+layout_mode = 0
+offset_left = 526.0
+offset_top = 516.0
+offset_right = 776.0
+offset_bottom = 596.0
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0.6313726, 0.32941177, 0.105882354, 1)
+theme_override_constants/icon_max_width = 36
+theme_override_fonts/font = SubResource("SystemFont_fr3u7")
+theme_override_font_sizes/font_size = 26
+theme_override_styles/normal = SubResource("StyleBoxTexture_vejfd")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_qbjc1")
+theme_override_styles/hover = SubResource("StyleBoxTexture_8f40t")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_ax7ky")
+text = "Main Menu"
+icon = ExtResource("12_6684s")
+
+[node name="ResultLivesContainer" type="HBoxContainer" parent="MainMenuButton" unique_id=276510409]
+visible = false
+layout_mode = 0
+offset_left = -360.0
+offset_top = -87.0
+offset_right = -202.0
+offset_bottom = -37.0
+
+[node name="Heart1" type="TextureRect" parent="MainMenuButton/ResultLivesContainer" unique_id=84171377]
+visible = false
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture = ExtResource("13_6b6bg")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Heart2" type="TextureRect" parent="MainMenuButton/ResultLivesContainer" unique_id=454104051]
+visible = false
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture = ExtResource("13_6b6bg")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Heart3" type="TextureRect" parent="MainMenuButton/ResultLivesContainer" unique_id=1545938756]
+visible = false
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture = ExtResource("13_6b6bg")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="RewardItem" type="TextureRect" parent="." unique_id=1656497212]
+layout_mode = 0
+offset_left = 710.0
+offset_top = 146.00002
+offset_right = 910.0
+offset_bottom = 346.0
+scale = Vector2(1.4, 1.4000006)
+mouse_filter = 2
+expand_mode = 1
+
+[node name="ResultIcon" type="TextureRect" parent="." unique_id=2061037242]
+visible = false
+layout_mode = 0
+offset_left = 297.0
+offset_top = 208.0
+offset_right = 337.0
+offset_bottom = 248.0
+mouse_filter = 2
+expand_mode = 1
+
+[node name="ResultExperssion" type="Label" parent="." unique_id=531690807]
+visible = false
+layout_mode = 0
+offset_left = 352.0
+offset_top = 203.0
+offset_right = 575.0
+offset_bottom = 252.0
+theme_override_colors/font_color = Color(0.41960785, 0.45882353, 0.10980392, 1)
+theme_override_fonts/font = SubResource("SystemFont_ycj30")
+theme_override_font_sizes/font_size = 40
+
+[node name="RewardDisplay" type="SubViewportContainer" parent="." unique_id=897554349]
+layout_mode = 0
+offset_left = 499.0
+offset_top = 142.0
+offset_right = 799.0
+offset_bottom = 442.0
+stretch = true
+
+[node name="SubViewport" type="SubViewport" parent="RewardDisplay" unique_id=599944346]
+own_world_3d = true
+transparent_bg = true
+handle_input_locally = false
+size = Vector2i(300, 300)
+render_target_update_mode = 4
+
+[node name="Node3D" parent="RewardDisplay/SubViewport" unique_id=455338592 instance=ExtResource("15_greeh")]
+
+[editable path="RewardDisplay/SubViewport/Node3D"]

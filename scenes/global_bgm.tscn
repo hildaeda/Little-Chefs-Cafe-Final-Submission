@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://dg4vrul7gyjbc"]
+
+[ext_resource type="AudioStream" uid="uid://bii6qtjpd0ql7" path="res://Frank/audio/bgm.ogg" id="1_17au5"]
+
+[node name="MenuBGM" type="AudioStreamPlayer" unique_id=25898295]
+stream = ExtResource("1_17au5")
+autoplay = true

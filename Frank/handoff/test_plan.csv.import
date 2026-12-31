@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://xwguds38uw5f"
+
+[deps]
+
+files=["res://Frank/handoff/test_plan.action.translation", "res://Frank/handoff/test_plan.expected.translation", "res://Frank/handoff/test_plan.检查内容.translation", "res://Frank/handoff/test_plan.status.translation"]
+
+source_file="res://Frank/handoff/test_plan.csv"
+dest_files=["res://Frank/handoff/test_plan.action.translation", "res://Frank/handoff/test_plan.expected.translation", "res://Frank/handoff/test_plan.检查内容.translation", "res://Frank/handoff/test_plan.status.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

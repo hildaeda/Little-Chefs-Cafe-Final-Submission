@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cfp4wdtkcmrly"]
+
+[ext_resource type="AudioStream" uid="uid://cioxd4jwbh8q1" path="res://Frank/audio/sfx_click.wav" id="1_2hjpx"]
+
+[node name="ClickSound" type="AudioStreamPlayer" unique_id=1717844252]
+stream = ExtResource("1_2hjpx")

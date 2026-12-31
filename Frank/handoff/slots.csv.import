@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://bs27inam4ekv4"
+
+[deps]
+
+files=["res://Frank/handoff/slots.ingredient.translation", "res://Frank/handoff/slots.production.translation", "res://Frank/handoff/slots.sprite.translation", "res://Frank/handoff/slots.screen.translation", "res://Frank/handoff/slots.screen.translation", "res://Frank/handoff/slots.tray.translation", "res://Frank/handoff/slots.tray.translation", "res://Frank/handoff/slots.hit.translation", "res://Frank/handoff/slots.hit.translation", "res://Frank/handoff/slots.sprite.translation", "res://Frank/handoff/slots.sprite.translation", "res://Frank/handoff/slots.sprite.translation", "res://Frank/handoff/slots.sprite.translation"]
+
+source_file="res://Frank/handoff/slots.csv"
+dest_files=["res://Frank/handoff/slots.ingredient.translation", "res://Frank/handoff/slots.production.translation", "res://Frank/handoff/slots.sprite.translation", "res://Frank/handoff/slots.screen.translation", "res://Frank/handoff/slots.screen.translation", "res://Frank/handoff/slots.tray.translation", "res://Frank/handoff/slots.tray.translation", "res://Frank/handoff/slots.hit.translation", "res://Frank/handoff/slots.hit.translation", "res://Frank/handoff/slots.sprite.translation", "res://Frank/handoff/slots.sprite.translation", "res://Frank/handoff/slots.sprite.translation", "res://Frank/handoff/slots.sprite.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

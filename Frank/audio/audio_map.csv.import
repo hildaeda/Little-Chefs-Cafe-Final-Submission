@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://xoqy2382q08i"
+
+[deps]
+
+files=["res://Frank/audio/audio_map.target.translation", "res://Frank/audio/audio_map.seconds.translation", "res://Frank/audio/audio_map.usage.translation", "res://Frank/audio/audio_map.source.translation", "res://Frank/audio/audio_map.source.translation", "res://Frank/audio/audio_map.status.translation"]
+
+source_file="res://Frank/audio/audio_map.csv"
+dest_files=["res://Frank/audio/audio_map.target.translation", "res://Frank/audio/audio_map.seconds.translation", "res://Frank/audio/audio_map.usage.translation", "res://Frank/audio/audio_map.source.translation", "res://Frank/audio/audio_map.source.translation", "res://Frank/audio/audio_map.status.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

@@ -1,0 +1,76 @@
+﻿file,width_px,height_px,alpha_channel,brief_label,role
+chibi/bear_burger.png,640,640,True,,2D artwork based on team model
+chibi/burger_order.png,640,640,True,,2D artwork based on team model
+chibi/moon_bear.png,896,896,True,,2D artwork based on team model
+chibi/mouse_chef_happy.png,512,512,True,,2D artwork based on team model
+chibi/mouse_chef_sad.png,512,512,True,,2D artwork based on team model
+environment/bg_gameplay.png,1280,720,False,Café interior,required
+environment/bg_main_menu.png,1280,720,False,Café exterior,required
+environment/ingredient_tray.png,586,242,True,Empty tray (8 slots),required
+environment/kitchen_counter.png,1280,304,True,Wooden counter,required
+environment/preparation_plate.png,484,164,True,Empty preparation plate,required
+environment/serving_plate.png,552,184,True,Serving plate,required
+extras/button_berry.png,348,88,True,,supporting
+extras/button_berry_hover.png,348,88,True,,supporting
+extras/button_berry_pressed.png,348,88,True,,supporting
+extras/button_mint.png,348,88,True,,supporting
+extras/button_mint_hover.png,348,88,True,,supporting
+extras/button_mint_pressed.png,348,88,True,,supporting
+extras/glyph_book.png,64,64,True,,supporting
+extras/glyph_home.png,64,64,True,,supporting
+extras/glyph_leave.png,64,64,True,,supporting
+extras/glyph_people.png,64,64,True,,supporting
+extras/glyph_play.png,64,64,True,,supporting
+extras/glyph_serve.png,64,64,True,,supporting
+extras/glyph_undo.png,64,64,True,,supporting
+extras/lives_panel.png,226,78,True,,supporting
+extras/shadow.png,400,72,True,,supporting
+extras/sparkle.png,56,65,True,,supporting
+extras/step_tile.png,261,282,True,,supporting
+ingredients/beef_patty.png,256,256,True,,ingredient sprite
+ingredients/bun_bottom.png,256,256,True,,ingredient sprite
+ingredients/bun_top.png,256,256,True,,ingredient sprite
+ingredients/cheese.png,256,256,True,,ingredient sprite
+ingredients/ice_cream_scoop.png,256,256,True,,ingredient sprite
+ingredients/lettuce.png,256,256,True,,ingredient sprite
+ingredients/onion.png,256,256,True,,ingredient sprite
+ingredients/tomato.png,256,256,True,,ingredient sprite
+menu/button_strawberry.png,872,196,True,,menu component
+menu/button_vanilla.png,822,157,True,,menu component
+menu/menu_board.png,830,1107,True,,menu component
+menu/menu_counter_lip.png,1280,109,False,,menu component
+mockups/01_main_menu.png,1280,720,False,,reference screen
+mockups/02_how_to_play.png,1280,720,True,,reference screen
+mockups/03_gameplay.png,1280,720,True,,reference screen
+mockups/04_food_completion.png,1280,720,True,,reference screen
+mockups/05_result_passed.png,1280,720,True,,reference screen
+mockups/06_result_failed.png,1280,720,True,,reference screen
+mockups/07_credits.png,1280,720,True,,reference screen
+mockups/08_gameplay_optional.png,1280,720,True,,reference screen
+optional/patience_bg.png,240,30,True,Patience bar background (if agreed),if agreed
+optional/patience_fill.png,240,30,True,Patience bar fill (if agreed),if agreed
+proofs/layered_main_menu.png,1280,720,True,,layout or high resolution export
+proofs/tray_empty_large.png,1951,806,True,,layout or high resolution export
+proofs/tray_full.png,1758,726,True,,layout or high resolution export
+reference/bear.png,512,512,True,,placement only
+ui/button_disabled.png,348,88,True,Disabled button,required
+ui/button_hover.png,348,88,True,Hover button,required
+ui/button_normal.png,348,88,True,Normal button,required
+ui/button_pressed.png,348,88,True,Pressed button,required
+ui/game_logo.png,980,560,True,Game logo,required
+ui/header_ribbon.png,554,110,True,Header ribbon,required
+ui/heart_empty.png,80,76,True,Empty heart,required
+ui/heart_full.png,80,76,True,Full heart,required
+ui/icon_arrow.png,80,80,True,Navigation arrow,required
+ui/icon_correct.png,80,80,True,Correct icon,required
+ui/icon_exit.png,80,80,True,Exit icon,required
+ui/icon_incorrect.png,80,80,True,Incorrect icon,required
+ui/level_panel.png,177,78,True,Level panel,required
+ui/npc_dialogue.png,294,152,True,NPC dialogue,required
+ui/order_bubble.png,324,174,True,Order bubble,required
+ui/result_panel.png,876,550,True,Result panel,required
+ui/reward_star.png,100,100,True,Reward star,required
+ui/score_panel.png,234,78,True,Score panel,required
+ui/timer_icon.png,92,94,True,Timer icon,required
+ui/timer_panel.png,218,78,True,Timer panel,required
+ui/tutorial_panel.png,1060,528,True,Tutorial panel,required

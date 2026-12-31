@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://de8p2pkbogonf"]
+
+[ext_resource type="PackedScene" uid="uid://cawxstqrw0vx3" path="res://Frank/Seal_Biscuit.glb" id="1_rdibu"]
+[ext_resource type="Script" uid="uid://dt30v0pefgkvi" path="res://Frank/seal_biscuit.gd" id="2_g7jmk"]
+
+[node name="Node3D" type="Node3D" unique_id=455338592]
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1169690999]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 2.5)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=754376217]
+transform = Transform3D(0.8660254, -0.3535534, 0.3535534, 0, 0.7071068, 0.7071068, -0.5, -0.61237246, 0.61237246, -0.32449853, 0, -0.3641026)
+
+[node name="FillLight" type="DirectionalLight3D" parent="." unique_id=937130066]
+transform = Transform3D(0.8660254, -0.12940952, -0.48296294, 0, 0.9659259, -0.25881904, 0.5, 0.22414388, 0.8365163, -0.32449853, 0, -0.3641026)
+light_energy = 0.5
+
+[node name="Seal_Biscuit" parent="." unique_id=1529333929 instance=ExtResource("1_rdibu")]
+transform = Transform3D(0.65, 0, 0, 0, 0.65, 0, 0, 0, 0.65, 0, 0.2, 0)
+script = ExtResource("2_g7jmk")

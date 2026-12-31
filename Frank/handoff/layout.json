@@ -1,0 +1,3261 @@
+{
+  "canvas": [
+    1280,
+    720
+  ],
+  "units": "px",
+  "origin": "top left",
+  "files": {
+    "bg_gameplay": {
+      "path": "environment/bg_gameplay.png",
+      "width": 1280,
+      "height": 720
+    },
+    "game_logo": {
+      "path": "ui/game_logo.png",
+      "width": 980,
+      "height": 560
+    },
+    "bear": {
+      "path": "reference/bear.png",
+      "width": 512,
+      "height": 512
+    },
+    "mouse_chef_happy": {
+      "path": "chibi/mouse_chef_happy.png",
+      "width": 512,
+      "height": 512
+    },
+    "mouse_chef_sad": {
+      "path": "chibi/mouse_chef_sad.png",
+      "width": 512,
+      "height": 512
+    },
+    "burger_order": {
+      "path": "chibi/burger_order.png",
+      "width": 640,
+      "height": 640
+    },
+    "moon_bear": {
+      "path": "chibi/moon_bear.png",
+      "width": 896,
+      "height": 896
+    },
+    "preparation_plate": {
+      "path": "environment/preparation_plate.png",
+      "width": 484,
+      "height": 164
+    },
+    "serving_plate": {
+      "path": "environment/serving_plate.png",
+      "width": 552,
+      "height": 184
+    },
+    "kitchen_counter": {
+      "path": "environment/kitchen_counter.png",
+      "width": 1280,
+      "height": 304
+    },
+    "button_mint_hover": {
+      "path": "extras/button_mint_hover.png",
+      "width": 348,
+      "height": 88
+    },
+    "button_mint_pressed": {
+      "path": "extras/button_mint_pressed.png",
+      "width": 348,
+      "height": 88
+    },
+    "button_berry_hover": {
+      "path": "extras/button_berry_hover.png",
+      "width": 348,
+      "height": 88
+    },
+    "button_berry_pressed": {
+      "path": "extras/button_berry_pressed.png",
+      "width": 348,
+      "height": 88
+    },
+    "button_normal": {
+      "path": "ui/button_normal.png",
+      "width": 348,
+      "height": 88
+    },
+    "button_hover": {
+      "path": "ui/button_hover.png",
+      "width": 348,
+      "height": 88
+    },
+    "button_pressed": {
+      "path": "ui/button_pressed.png",
+      "width": 348,
+      "height": 88
+    },
+    "button_disabled": {
+      "path": "ui/button_disabled.png",
+      "width": 348,
+      "height": 88
+    },
+    "button_mint": {
+      "path": "extras/button_mint.png",
+      "width": 348,
+      "height": 88
+    },
+    "button_berry": {
+      "path": "extras/button_berry.png",
+      "width": 348,
+      "height": 88
+    },
+    "heart_full": {
+      "path": "ui/heart_full.png",
+      "width": 80,
+      "height": 76
+    },
+    "heart_empty": {
+      "path": "ui/heart_empty.png",
+      "width": 80,
+      "height": 76
+    },
+    "reward_star": {
+      "path": "ui/reward_star.png",
+      "width": 100,
+      "height": 100
+    },
+    "timer_icon": {
+      "path": "ui/timer_icon.png",
+      "width": 92,
+      "height": 94
+    },
+    "level_panel": {
+      "path": "ui/level_panel.png",
+      "width": 177,
+      "height": 78
+    },
+    "timer_panel": {
+      "path": "ui/timer_panel.png",
+      "width": 218,
+      "height": 78
+    },
+    "score_panel": {
+      "path": "ui/score_panel.png",
+      "width": 234,
+      "height": 78
+    },
+    "lives_panel": {
+      "path": "extras/lives_panel.png",
+      "width": 226,
+      "height": 78
+    },
+    "order_bubble": {
+      "path": "ui/order_bubble.png",
+      "width": 324,
+      "height": 174
+    },
+    "npc_dialogue": {
+      "path": "ui/npc_dialogue.png",
+      "width": 294,
+      "height": 152
+    },
+    "patience_bg": {
+      "path": "optional/patience_bg.png",
+      "width": 240,
+      "height": 30
+    },
+    "patience_fill": {
+      "path": "optional/patience_fill.png",
+      "width": 240,
+      "height": 30
+    },
+    "tutorial_panel": {
+      "path": "ui/tutorial_panel.png",
+      "width": 1060,
+      "height": 528
+    },
+    "result_panel": {
+      "path": "ui/result_panel.png",
+      "width": 876,
+      "height": 550
+    },
+    "header_ribbon": {
+      "path": "ui/header_ribbon.png",
+      "width": 554,
+      "height": 110
+    },
+    "icon_correct": {
+      "path": "ui/icon_correct.png",
+      "width": 80,
+      "height": 80
+    },
+    "icon_incorrect": {
+      "path": "ui/icon_incorrect.png",
+      "width": 80,
+      "height": 80
+    },
+    "icon_exit": {
+      "path": "ui/icon_exit.png",
+      "width": 80,
+      "height": 80
+    },
+    "icon_arrow": {
+      "path": "ui/icon_arrow.png",
+      "width": 80,
+      "height": 80
+    },
+    "glyph_play": {
+      "path": "extras/glyph_play.png",
+      "width": 64,
+      "height": 64
+    },
+    "glyph_book": {
+      "path": "extras/glyph_book.png",
+      "width": 64,
+      "height": 64
+    },
+    "glyph_people": {
+      "path": "extras/glyph_people.png",
+      "width": 64,
+      "height": 64
+    },
+    "glyph_leave": {
+      "path": "extras/glyph_leave.png",
+      "width": 64,
+      "height": 64
+    },
+    "glyph_serve": {
+      "path": "extras/glyph_serve.png",
+      "width": 64,
+      "height": 64
+    },
+    "glyph_undo": {
+      "path": "extras/glyph_undo.png",
+      "width": 64,
+      "height": 64
+    },
+    "glyph_home": {
+      "path": "extras/glyph_home.png",
+      "width": 64,
+      "height": 64
+    },
+    "step_tile": {
+      "path": "extras/step_tile.png",
+      "width": 261,
+      "height": 282
+    },
+    "sparkle": {
+      "path": "extras/sparkle.png",
+      "width": 56,
+      "height": 65
+    },
+    "shadow": {
+      "path": "extras/shadow.png",
+      "width": 400,
+      "height": 72
+    },
+    "bg_main_menu": {
+      "path": "environment/bg_main_menu.png",
+      "width": 1280,
+      "height": 720
+    },
+    "menu_board": {
+      "path": "menu/menu_board.png",
+      "width": 830,
+      "height": 1107
+    },
+    "button_strawberry": {
+      "path": "menu/button_strawberry.png",
+      "width": 872,
+      "height": 196
+    },
+    "button_vanilla": {
+      "path": "menu/button_vanilla.png",
+      "width": 822,
+      "height": 157
+    },
+    "menu_counter_lip": {
+      "path": "menu/menu_counter_lip.png",
+      "width": 1280,
+      "height": 109
+    },
+    "bear_burger": {
+      "path": "chibi/bear_burger.png",
+      "width": 640,
+      "height": 640
+    },
+    "ingredient_tray": {
+      "path": "environment/ingredient_tray.png",
+      "width": 586,
+      "height": 242
+    },
+    "bun_top": {
+      "path": "ingredients/bun_top.png",
+      "width": 256,
+      "height": 256
+    },
+    "bun_bottom": {
+      "path": "ingredients/bun_bottom.png",
+      "width": 256,
+      "height": 256
+    },
+    "beef_patty": {
+      "path": "ingredients/beef_patty.png",
+      "width": 256,
+      "height": 256
+    },
+    "cheese": {
+      "path": "ingredients/cheese.png",
+      "width": 256,
+      "height": 256
+    },
+    "lettuce": {
+      "path": "ingredients/lettuce.png",
+      "width": 256,
+      "height": 256
+    },
+    "tomato": {
+      "path": "ingredients/tomato.png",
+      "width": 256,
+      "height": 256
+    },
+    "onion": {
+      "path": "ingredients/onion.png",
+      "width": 256,
+      "height": 256
+    },
+    "ice_cream_scoop": {
+      "path": "ingredients/ice_cream_scoop.png",
+      "width": 256,
+      "height": 256
+    }
+  },
+  "screens": {
+    "01_main_menu": {
+      "objects": [
+        {
+          "id": "bg_main_menu",
+          "type": "image",
+          "source": "environment/bg_main_menu.png",
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 720,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "mouse_chef_happy",
+          "type": "image",
+          "source": "chibi/mouse_chef_happy.png",
+          "x": 14,
+          "y": 70,
+          "w": 634,
+          "h": 634,
+          "mirror": true,
+          "opacity": 1
+        },
+        {
+          "id": "menu_counter_lip",
+          "type": "image",
+          "source": "menu/menu_counter_lip.png",
+          "x": 0,
+          "y": 611,
+          "w": 1280,
+          "h": 109,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "shadow",
+          "type": "image",
+          "source": "extras/shadow.png",
+          "x": 296,
+          "y": 632,
+          "w": 451,
+          "h": 88,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "serving_plate",
+          "type": "image",
+          "source": "environment/serving_plate.png",
+          "x": 299,
+          "y": 567,
+          "w": 437,
+          "h": 146,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "shadow",
+          "type": "image",
+          "source": "extras/shadow.png",
+          "x": 380,
+          "y": 635,
+          "w": 281,
+          "h": 49,
+          "mirror": false,
+          "opacity": 0.72
+        },
+        {
+          "id": "bear_burger",
+          "type": "image",
+          "source": "chibi/bear_burger.png",
+          "x": 390,
+          "y": 402,
+          "w": 260,
+          "h": 260,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "menu_board",
+          "type": "image",
+          "source": "menu/menu_board.png",
+          "x": 695,
+          "y": 0,
+          "w": 566,
+          "h": 689,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "game_logo",
+          "type": "image",
+          "source": "ui/game_logo.png",
+          "x": 785,
+          "y": 49,
+          "w": 386,
+          "h": 220,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "button_strawberry",
+          "type": "image",
+          "source": "menu/button_strawberry.png",
+          "x": 760,
+          "y": 264,
+          "w": 434,
+          "h": 98,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "glyph_play",
+          "type": "image",
+          "source": "extras/glyph_play.png",
+          "x": 815,
+          "y": 285,
+          "w": 50,
+          "h": 50,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_11",
+          "type": "text",
+          "label": "Start Game",
+          "x": 1012.154,
+          "center_y": 309.08,
+          "baseline": 323.1,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 39,
+          "color": "#fff7d6",
+          "width": 216
+        },
+        {
+          "id": "button_vanilla",
+          "type": "image",
+          "source": "menu/button_vanilla.png",
+          "x": 771,
+          "y": 369,
+          "w": 411,
+          "h": 76,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "glyph_book",
+          "type": "image",
+          "source": "extras/glyph_book.png",
+          "x": 826,
+          "y": 383,
+          "w": 42,
+          "h": 42,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_14",
+          "type": "text",
+          "label": "How to Play",
+          "x": 1009.7909999999999,
+          "center_y": 403.96,
+          "baseline": 412.5,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 34,
+          "color": "#642814",
+          "width": 194
+        },
+        {
+          "id": "button_vanilla",
+          "type": "image",
+          "source": "menu/button_vanilla.png",
+          "x": 771,
+          "y": 450,
+          "w": 411,
+          "h": 76,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "glyph_people",
+          "type": "image",
+          "source": "extras/glyph_people.png",
+          "x": 826,
+          "y": 464,
+          "w": 42,
+          "h": 42,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_17",
+          "type": "text",
+          "label": "Credits",
+          "x": 1009.7909999999999,
+          "center_y": 484.96,
+          "baseline": 497,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 34,
+          "color": "#642814",
+          "width": 120
+        },
+        {
+          "id": "button_vanilla",
+          "type": "image",
+          "source": "menu/button_vanilla.png",
+          "x": 771,
+          "y": 531,
+          "w": 411,
+          "h": 76,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "glyph_leave",
+          "type": "image",
+          "source": "extras/glyph_leave.png",
+          "x": 826,
+          "y": 545,
+          "w": 42,
+          "h": 42,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_20",
+          "type": "text",
+          "label": "Exit",
+          "x": 1009.7909999999999,
+          "center_y": 565.96,
+          "baseline": 578,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 34,
+          "color": "#642814",
+          "width": 62
+        }
+      ],
+      "links": [
+        {
+          "title": "Start Game",
+          "to": "03_gameplay",
+          "x": 760,
+          "y": 264,
+          "w": 434,
+          "h": 98
+        },
+        {
+          "title": "How to Play",
+          "to": "02_how_to_play",
+          "x": 771,
+          "y": 369,
+          "w": 411,
+          "h": 76
+        },
+        {
+          "title": "Credits",
+          "to": "07_credits",
+          "x": 771,
+          "y": 450,
+          "w": 411,
+          "h": 76
+        },
+        {
+          "title": "Exit",
+          "to": "exit",
+          "x": 771,
+          "y": 531,
+          "w": 411,
+          "h": 76
+        }
+      ],
+      "artwork": "mockups/01_main_menu.png",
+      "layeredPreview": "proofs/layered_main_menu.png"
+    },
+    "02_how_to_play": {
+      "objects": [
+        {
+          "id": "bg_gameplay",
+          "type": "image",
+          "source": "environment/bg_gameplay.png",
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 720,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "type": "shade",
+          "opacity": 0.38,
+          "color": "#39160d"
+        },
+        {
+          "id": "tutorial_panel",
+          "type": "image",
+          "source": "ui/tutorial_panel.png",
+          "x": 110,
+          "y": 103,
+          "w": 1060,
+          "h": 528,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "header_ribbon",
+          "type": "image",
+          "source": "ui/header_ribbon.png",
+          "x": 363,
+          "y": 46,
+          "w": 554,
+          "h": 110,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_4",
+          "type": "text",
+          "label": "How to Play",
+          "x": 640,
+          "center_y": 88.9,
+          "baseline": 98.9,
+          "anchor": "center",
+          "font": "Cooper Black",
+          "size": 38,
+          "color": "#fff7df",
+          "width": 233
+        },
+        {
+          "id": "step_tile",
+          "type": "image",
+          "source": "extras/step_tile.png",
+          "x": 227,
+          "y": 192,
+          "w": 261,
+          "h": 282,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "reward_star",
+          "type": "image",
+          "source": "ui/reward_star.png",
+          "x": 233,
+          "y": 185,
+          "w": 61,
+          "h": 61,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_7",
+          "type": "text",
+          "label": "1",
+          "x": 264,
+          "center_y": 217,
+          "baseline": 225,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 23,
+          "color": "#673323",
+          "width": 14
+        },
+        {
+          "id": "order_bubble",
+          "type": "image",
+          "source": "ui/order_bubble.png",
+          "x": 274,
+          "y": 209,
+          "w": 166,
+          "h": 108,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "burger_order",
+          "type": "image",
+          "source": "chibi/burger_order.png",
+          "x": 315,
+          "y": 214,
+          "w": 84,
+          "h": 84,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_10",
+          "type": "text",
+          "label": "Check the order",
+          "x": 357,
+          "center_y": 347,
+          "baseline": 356,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 24,
+          "color": "#763729",
+          "width": 187
+        },
+        {
+          "id": "label_11",
+          "type": "text",
+          "label": "Look at the burger",
+          "x": 357,
+          "center_y": 394,
+          "baseline": 399,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 18,
+          "color": "#835036",
+          "width": 160
+        },
+        {
+          "id": "label_12",
+          "type": "text",
+          "label": "your customer wants.",
+          "x": 357,
+          "center_y": 420,
+          "baseline": 425,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 18,
+          "color": "#835036",
+          "width": 188
+        },
+        {
+          "id": "step_tile",
+          "type": "image",
+          "source": "extras/step_tile.png",
+          "x": 515,
+          "y": 192,
+          "w": 261,
+          "h": 282,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "reward_star",
+          "type": "image",
+          "source": "ui/reward_star.png",
+          "x": 521,
+          "y": 185,
+          "w": 61,
+          "h": 61,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_15",
+          "type": "text",
+          "label": "2",
+          "x": 552,
+          "center_y": 217,
+          "baseline": 225,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 23,
+          "color": "#673323",
+          "width": 14
+        },
+        {
+          "id": "bun_bottom",
+          "type": "image",
+          "source": "ingredients/bun_bottom.png",
+          "x": 575,
+          "y": 202,
+          "w": 69,
+          "h": 69,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "beef_patty",
+          "type": "image",
+          "source": "ingredients/beef_patty.png",
+          "x": 648,
+          "y": 202,
+          "w": 69,
+          "h": 69,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "cheese",
+          "type": "image",
+          "source": "ingredients/cheese.png",
+          "x": 575,
+          "y": 256,
+          "w": 69,
+          "h": 69,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "bun_top",
+          "type": "image",
+          "source": "ingredients/bun_top.png",
+          "x": 648,
+          "y": 256,
+          "w": 69,
+          "h": 69,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_20",
+          "type": "text",
+          "label": "Pick ingredients",
+          "x": 645,
+          "center_y": 347,
+          "baseline": 353.5,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 24,
+          "color": "#763729",
+          "width": 187
+        },
+        {
+          "id": "label_21",
+          "type": "text",
+          "label": "Choose the ingredients",
+          "x": 645,
+          "center_y": 394,
+          "baseline": 399,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 18,
+          "color": "#835036",
+          "width": 202
+        },
+        {
+          "id": "label_22",
+          "type": "text",
+          "label": "from the tray.",
+          "x": 645,
+          "center_y": 420,
+          "baseline": 425,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 18,
+          "color": "#835036",
+          "width": 115
+        },
+        {
+          "id": "step_tile",
+          "type": "image",
+          "source": "extras/step_tile.png",
+          "x": 803,
+          "y": 192,
+          "w": 261,
+          "h": 282,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "reward_star",
+          "type": "image",
+          "source": "ui/reward_star.png",
+          "x": 809,
+          "y": 185,
+          "w": 61,
+          "h": 61,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_25",
+          "type": "text",
+          "label": "3",
+          "x": 840,
+          "center_y": 217,
+          "baseline": 225,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 23,
+          "color": "#673323",
+          "width": 14
+        },
+        {
+          "id": "timer_icon",
+          "type": "image",
+          "source": "ui/timer_icon.png",
+          "x": 889,
+          "y": 211,
+          "w": 91,
+          "h": 93,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "icon_correct",
+          "type": "image",
+          "source": "ui/icon_correct.png",
+          "x": 945,
+          "y": 262,
+          "w": 55,
+          "h": 55,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_28",
+          "type": "text",
+          "label": "Serve in time",
+          "x": 933,
+          "center_y": 347,
+          "baseline": 356,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 24,
+          "color": "#763729",
+          "width": 151
+        },
+        {
+          "id": "label_29",
+          "type": "text",
+          "label": "Press Serve before",
+          "x": 933,
+          "center_y": 394,
+          "baseline": 401,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 18,
+          "color": "#835036",
+          "width": 166
+        },
+        {
+          "id": "label_30",
+          "type": "text",
+          "label": "the timer runs out.",
+          "x": 933,
+          "center_y": 420,
+          "baseline": 427,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 18,
+          "color": "#835036",
+          "width": 160
+        },
+        {
+          "id": "shadow",
+          "type": "image",
+          "source": "extras/shadow.png",
+          "x": 4,
+          "y": 620,
+          "w": 232,
+          "h": 42,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "mouse_chef_happy",
+          "type": "image",
+          "source": "chibi/mouse_chef_happy.png",
+          "x": 3,
+          "y": 407,
+          "w": 244,
+          "h": 244,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "button_normal",
+          "type": "image",
+          "source": "ui/button_normal.png",
+          "x": 319,
+          "y": 510,
+          "w": 294,
+          "h": 78,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "glyph_home",
+          "type": "image",
+          "source": "extras/glyph_home.png",
+          "x": 340,
+          "y": 526,
+          "w": 40,
+          "h": 40,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_35",
+          "type": "text",
+          "label": "Main Menu",
+          "x": 483.346,
+          "center_y": 545.88,
+          "baseline": 555.4,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 26,
+          "color": "#673323",
+          "width": 135
+        },
+        {
+          "id": "button_mint",
+          "type": "image",
+          "source": "extras/button_mint.png",
+          "x": 662,
+          "y": 510,
+          "w": 294,
+          "h": 78,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "glyph_play",
+          "type": "image",
+          "source": "extras/glyph_play.png",
+          "x": 683,
+          "y": 526,
+          "w": 40,
+          "h": 40,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_38",
+          "type": "text",
+          "label": "Start Game",
+          "x": 826.346,
+          "center_y": 545.88,
+          "baseline": 555.4,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 26,
+          "color": "#673323",
+          "width": 144
+        }
+      ],
+      "links": [
+        {
+          "title": "Main Menu",
+          "to": "01_main_menu",
+          "x": 319,
+          "y": 510,
+          "w": 294,
+          "h": 78
+        },
+        {
+          "title": "Start Game",
+          "to": "03_gameplay",
+          "x": 662,
+          "y": 510,
+          "w": 294,
+          "h": 78
+        }
+      ]
+    },
+    "03_gameplay": {
+      "objects": [
+        {
+          "id": "bg_gameplay",
+          "type": "image",
+          "source": "environment/bg_gameplay.png",
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 720,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "level_panel",
+          "type": "image",
+          "source": "ui/level_panel.png",
+          "x": 32,
+          "y": 19,
+          "w": 162,
+          "h": 74,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_2",
+          "type": "text",
+          "label": "Level 1",
+          "x": 113,
+          "center_y": 52,
+          "baseline": 63,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 30,
+          "color": "#673323",
+          "width": 102
+        },
+        {
+          "id": "lives_panel",
+          "type": "image",
+          "source": "extras/lives_panel.png",
+          "x": 231,
+          "y": 19,
+          "w": 220,
+          "h": 74,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "heart_full",
+          "type": "image",
+          "source": "ui/heart_full.png",
+          "x": 250,
+          "y": 25,
+          "w": 57,
+          "h": 54,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "heart_full",
+          "type": "image",
+          "source": "ui/heart_full.png",
+          "x": 313,
+          "y": 25,
+          "w": 57,
+          "h": 54,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "heart_full",
+          "type": "image",
+          "source": "ui/heart_full.png",
+          "x": 376,
+          "y": 25,
+          "w": 57,
+          "h": 54,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "timer_panel",
+          "type": "image",
+          "source": "ui/timer_panel.png",
+          "x": 530,
+          "y": 19,
+          "w": 218,
+          "h": 78,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "timer_icon",
+          "type": "image",
+          "source": "ui/timer_icon.png",
+          "x": 541,
+          "y": 23,
+          "w": 63,
+          "h": 64,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_9",
+          "type": "text",
+          "label": "00:20",
+          "x": 665,
+          "center_y": 55,
+          "baseline": 66.5,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 32,
+          "color": "#673323",
+          "width": 86
+        },
+        {
+          "id": "score_panel",
+          "type": "image",
+          "source": "ui/score_panel.png",
+          "x": 842,
+          "y": 19,
+          "w": 234,
+          "h": 78,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "reward_star",
+          "type": "image",
+          "source": "ui/reward_star.png",
+          "x": 852,
+          "y": 25,
+          "w": 57,
+          "h": 57,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_12",
+          "type": "text",
+          "label": "Score  0",
+          "x": 983,
+          "center_y": 54,
+          "baseline": 64,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 28,
+          "color": "#673323",
+          "width": 111
+        },
+        {
+          "id": "icon_exit",
+          "type": "image",
+          "source": "ui/icon_exit.png",
+          "x": 1167,
+          "y": 18,
+          "w": 80,
+          "h": 80,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "bear",
+          "type": "image",
+          "source": "reference/bear.png",
+          "x": 92,
+          "y": 142,
+          "w": 341,
+          "h": 341,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "order_bubble",
+          "type": "image",
+          "source": "ui/order_bubble.png",
+          "x": 367,
+          "y": 114,
+          "w": 321,
+          "h": 179,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "burger_order",
+          "type": "image",
+          "source": "chibi/burger_order.png",
+          "x": 383,
+          "y": 143,
+          "w": 98,
+          "h": 98,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_17",
+          "type": "text",
+          "label": "Double Cheese",
+          "x": 576,
+          "center_y": 173,
+          "baseline": 181,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 22,
+          "color": "#673323",
+          "width": 162
+        },
+        {
+          "id": "label_18",
+          "type": "text",
+          "label": "Burger",
+          "x": 576,
+          "center_y": 208,
+          "baseline": 215,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 28,
+          "color": "#673323",
+          "width": 94
+        },
+        {
+          "id": "mouse_chef_happy",
+          "type": "image",
+          "source": "chibi/mouse_chef_happy.png",
+          "x": 939,
+          "y": 111,
+          "w": 334,
+          "h": 334,
+          "mirror": true,
+          "opacity": 1
+        },
+        {
+          "id": "npc_dialogue",
+          "type": "image",
+          "source": "ui/npc_dialogue.png",
+          "x": 696,
+          "y": 161,
+          "w": 254,
+          "h": 140,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_21",
+          "type": "text",
+          "label": "Let’s make a",
+          "x": 823,
+          "center_y": 204,
+          "baseline": 213,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 25,
+          "color": "#673323",
+          "width": 152
+        },
+        {
+          "id": "label_22",
+          "type": "text",
+          "label": "burger!",
+          "x": 823,
+          "center_y": 239,
+          "baseline": 246,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 28,
+          "color": "#673323",
+          "width": 101
+        },
+        {
+          "id": "kitchen_counter",
+          "type": "image",
+          "source": "environment/kitchen_counter.png",
+          "x": 0,
+          "y": 416,
+          "w": 1280,
+          "h": 304,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "shadow",
+          "type": "image",
+          "source": "extras/shadow.png",
+          "x": 6,
+          "y": 588,
+          "w": 338,
+          "h": 61,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "preparation_plate",
+          "type": "image",
+          "source": "environment/preparation_plate.png",
+          "x": 8,
+          "y": 507,
+          "w": 334,
+          "h": 114,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "ingredient_tray",
+          "type": "image",
+          "source": "environment/ingredient_tray.png",
+          "x": 351,
+          "y": 446,
+          "w": 586,
+          "h": 242,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "contact_1",
+          "type": "image",
+          "source": "extras/shadow.png",
+          "x": 390,
+          "y": 536,
+          "w": 99,
+          "h": 19,
+          "mirror": false,
+          "opacity": 0.58
+        },
+        {
+          "id": "slot_1",
+          "type": "image",
+          "source": "ingredients/bun_top.png",
+          "x": 386,
+          "y": 457,
+          "w": 106,
+          "h": 106,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "contact_2",
+          "type": "image",
+          "source": "extras/shadow.png",
+          "x": 527,
+          "y": 532,
+          "w": 98,
+          "h": 19,
+          "mirror": false,
+          "opacity": 0.58
+        },
+        {
+          "id": "slot_2",
+          "type": "image",
+          "source": "ingredients/bun_bottom.png",
+          "x": 523,
+          "y": 457,
+          "w": 106,
+          "h": 106,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "contact_3",
+          "type": "image",
+          "source": "extras/shadow.png",
+          "x": 663,
+          "y": 535,
+          "w": 97,
+          "h": 19,
+          "mirror": false,
+          "opacity": 0.58
+        },
+        {
+          "id": "slot_3",
+          "type": "image",
+          "source": "ingredients/beef_patty.png",
+          "x": 659,
+          "y": 458,
+          "w": 104,
+          "h": 104,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "contact_4",
+          "type": "image",
+          "source": "extras/shadow.png",
+          "x": 808,
+          "y": 536,
+          "w": 81,
+          "h": 19,
+          "mirror": false,
+          "opacity": 0.58
+        },
+        {
+          "id": "slot_4",
+          "type": "image",
+          "source": "ingredients/cheese.png",
+          "x": 799,
+          "y": 461,
+          "w": 98,
+          "h": 98,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "contact_5",
+          "type": "image",
+          "source": "extras/shadow.png",
+          "x": 394,
+          "y": 639,
+          "w": 90,
+          "h": 19,
+          "mirror": false,
+          "opacity": 0.58
+        },
+        {
+          "id": "slot_5",
+          "type": "image",
+          "source": "ingredients/lettuce.png",
+          "x": 390,
+          "y": 563,
+          "w": 99,
+          "h": 99,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "contact_6",
+          "type": "image",
+          "source": "extras/shadow.png",
+          "x": 532,
+          "y": 639,
+          "w": 89,
+          "h": 19,
+          "mirror": false,
+          "opacity": 0.58
+        },
+        {
+          "id": "slot_6",
+          "type": "image",
+          "source": "ingredients/tomato.png",
+          "x": 527,
+          "y": 563,
+          "w": 99,
+          "h": 99,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "contact_7",
+          "type": "image",
+          "source": "extras/shadow.png",
+          "x": 662,
+          "y": 639,
+          "w": 98,
+          "h": 19,
+          "mirror": false,
+          "opacity": 0.58
+        },
+        {
+          "id": "slot_7",
+          "type": "image",
+          "source": "ingredients/onion.png",
+          "x": 658,
+          "y": 559,
+          "w": 107,
+          "h": 107,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "contact_8",
+          "type": "image",
+          "source": "extras/shadow.png",
+          "x": 818,
+          "y": 644,
+          "w": 61,
+          "h": 19,
+          "mirror": false,
+          "opacity": 0.58
+        },
+        {
+          "id": "slot_8",
+          "type": "image",
+          "source": "ingredients/ice_cream_scoop.png",
+          "x": 806,
+          "y": 570,
+          "w": 85,
+          "h": 85,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "button_mint",
+          "type": "image",
+          "source": "extras/button_mint.png",
+          "x": 960,
+          "y": 472,
+          "w": 293,
+          "h": 88,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "glyph_serve",
+          "type": "image",
+          "source": "extras/glyph_serve.png",
+          "x": 981,
+          "y": 490,
+          "w": 45,
+          "h": 45,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_45",
+          "type": "text",
+          "label": "Serve",
+          "x": 1123.787,
+          "center_y": 512.48,
+          "baseline": 524.5,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 33,
+          "color": "#673323",
+          "width": 93
+        },
+        {
+          "id": "button_normal",
+          "type": "image",
+          "source": "ui/button_normal.png",
+          "x": 960,
+          "y": 578,
+          "w": 293,
+          "h": 82,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "glyph_undo",
+          "type": "image",
+          "source": "extras/glyph_undo.png",
+          "x": 981,
+          "y": 595,
+          "w": 42,
+          "h": 42,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_48",
+          "type": "text",
+          "label": "Remove",
+          "x": 1123.787,
+          "center_y": 615.72,
+          "baseline": 625.7,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 29,
+          "color": "#673323",
+          "width": 113
+        }
+      ],
+      "links": [
+        {
+          "title": "Exit to menu",
+          "to": "01_main_menu",
+          "x": 1167,
+          "y": 18,
+          "w": 80,
+          "h": 80
+        },
+        {
+          "title": "Serve",
+          "to": "04_food_completion",
+          "x": 960,
+          "y": 472,
+          "w": 293,
+          "h": 88
+        }
+      ]
+    },
+    "04_food_completion": {
+      "objects": [
+        {
+          "id": "bg_gameplay",
+          "type": "image",
+          "source": "environment/bg_gameplay.png",
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 720,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "type": "shade",
+          "opacity": 0.42,
+          "color": "#39160d"
+        },
+        {
+          "id": "result_panel",
+          "type": "image",
+          "source": "ui/result_panel.png",
+          "x": 202,
+          "y": 89,
+          "w": 876,
+          "h": 550,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "header_ribbon",
+          "type": "image",
+          "source": "ui/header_ribbon.png",
+          "x": 363,
+          "y": 34,
+          "w": 554,
+          "h": 110,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_4",
+          "type": "text",
+          "label": "Correct!",
+          "x": 640,
+          "center_y": 76.9,
+          "baseline": 89.9,
+          "anchor": "center",
+          "font": "Cooper Black",
+          "size": 38,
+          "color": "#fff7df",
+          "width": 160
+        },
+        {
+          "id": "shadow",
+          "type": "image",
+          "source": "extras/shadow.png",
+          "x": 404,
+          "y": 380,
+          "w": 472,
+          "h": 87,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "serving_plate",
+          "type": "image",
+          "source": "environment/serving_plate.png",
+          "x": 420,
+          "y": 321,
+          "w": 440,
+          "h": 147,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "shadow",
+          "type": "image",
+          "source": "extras/shadow.png",
+          "x": 502,
+          "y": 364,
+          "w": 276,
+          "h": 54,
+          "mirror": false,
+          "opacity": 0.75
+        },
+        {
+          "id": "burger_order",
+          "type": "image",
+          "source": "chibi/burger_order.png",
+          "x": 512,
+          "y": 141,
+          "w": 256,
+          "h": 256,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "sparkle",
+          "type": "image",
+          "source": "extras/sparkle.png",
+          "x": 408,
+          "y": 194,
+          "w": 61,
+          "h": 67,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "sparkle",
+          "type": "image",
+          "source": "extras/sparkle.png",
+          "x": 781,
+          "y": 146,
+          "w": 46,
+          "h": 51,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "sparkle",
+          "type": "image",
+          "source": "extras/sparkle.png",
+          "x": 796,
+          "y": 271,
+          "w": 74,
+          "h": 81,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "sparkle",
+          "type": "image",
+          "source": "extras/sparkle.png",
+          "x": 458,
+          "y": 302,
+          "w": 42,
+          "h": 46,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "icon_correct",
+          "type": "image",
+          "source": "ui/icon_correct.png",
+          "x": 482,
+          "y": 473,
+          "w": 55,
+          "h": 55,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_14",
+          "type": "text",
+          "label": "+100 points",
+          "x": 673,
+          "center_y": 500,
+          "baseline": 509.5,
+          "anchor": "center",
+          "font": "Cooper Black",
+          "size": 39,
+          "color": "#37773b",
+          "width": 228
+        },
+        {
+          "id": "button_mint",
+          "type": "image",
+          "source": "extras/button_mint.png",
+          "x": 486,
+          "y": 536,
+          "w": 308,
+          "h": 79,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_16",
+          "type": "text",
+          "label": "Continue",
+          "x": 640,
+          "center_y": 572.34,
+          "baseline": 583.3,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 30,
+          "color": "#673323",
+          "width": 131
+        }
+      ],
+      "links": [
+        {
+          "title": "Continue",
+          "to": "05_result_passed",
+          "x": 486,
+          "y": 536,
+          "w": 308,
+          "h": 79
+        }
+      ]
+    },
+    "05_result_passed": {
+      "objects": [
+        {
+          "id": "bg_gameplay",
+          "type": "image",
+          "source": "environment/bg_gameplay.png",
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 720,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "type": "shade",
+          "opacity": 0.39,
+          "color": "#39160d"
+        },
+        {
+          "id": "result_panel",
+          "type": "image",
+          "source": "ui/result_panel.png",
+          "x": 202,
+          "y": 96,
+          "w": 876,
+          "h": 550,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "header_ribbon",
+          "type": "image",
+          "source": "ui/header_ribbon.png",
+          "x": 363,
+          "y": 43,
+          "w": 554,
+          "h": 110,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_4",
+          "type": "text",
+          "label": "Passed!",
+          "x": 640,
+          "center_y": 85.9,
+          "baseline": 98.4,
+          "anchor": "center",
+          "font": "Cooper Black",
+          "size": 38,
+          "color": "#fff7df",
+          "width": 140
+        },
+        {
+          "id": "icon_correct",
+          "type": "image",
+          "source": "ui/icon_correct.png",
+          "x": 301,
+          "y": 193,
+          "w": 67,
+          "h": 67,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_6",
+          "type": "text",
+          "label": "Great job!",
+          "x": 488,
+          "center_y": 226,
+          "baseline": 234.5,
+          "anchor": "center",
+          "font": "Cooper Black",
+          "size": 35,
+          "color": "#387246",
+          "width": 176
+        },
+        {
+          "id": "label_7",
+          "type": "text",
+          "label": "Score",
+          "x": 446,
+          "center_y": 302,
+          "baseline": 311.5,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 26,
+          "color": "#905439",
+          "width": 75
+        },
+        {
+          "id": "label_8",
+          "type": "text",
+          "label": "100",
+          "x": 446,
+          "center_y": 360,
+          "baseline": 378.5,
+          "anchor": "center",
+          "font": "Cooper Black",
+          "size": 67,
+          "color": "#673323",
+          "width": 118
+        },
+        {
+          "id": "label_9",
+          "type": "text",
+          "label": "Lives left",
+          "x": 446,
+          "center_y": 424,
+          "baseline": 433,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 24,
+          "color": "#905439",
+          "width": 104
+        },
+        {
+          "id": "heart_full",
+          "type": "image",
+          "source": "ui/heart_full.png",
+          "x": 349,
+          "y": 446,
+          "w": 61,
+          "h": 58,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "heart_full",
+          "type": "image",
+          "source": "ui/heart_full.png",
+          "x": 415,
+          "y": 446,
+          "w": 61,
+          "h": 58,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "heart_full",
+          "type": "image",
+          "source": "ui/heart_full.png",
+          "x": 481,
+          "y": 446,
+          "w": 61,
+          "h": 58,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "shadow",
+          "type": "image",
+          "source": "extras/shadow.png",
+          "x": 670,
+          "y": 411,
+          "w": 324,
+          "h": 48,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "moon_bear",
+          "type": "image",
+          "source": "chibi/moon_bear.png",
+          "x": 678,
+          "y": 150,
+          "w": 300,
+          "h": 300,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_15",
+          "type": "text",
+          "label": "Reward unlocked",
+          "x": 828,
+          "center_y": 469,
+          "baseline": 478,
+          "anchor": "center",
+          "font": "Cooper Black",
+          "size": 27,
+          "color": "#a14a30",
+          "width": 243
+        },
+        {
+          "id": "label_16",
+          "type": "text",
+          "label": "Moon and Bear",
+          "x": 828,
+          "center_y": 501,
+          "baseline": 509,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 23,
+          "color": "#673323",
+          "width": 168
+        },
+        {
+          "id": "button_mint",
+          "type": "image",
+          "source": "extras/button_mint.png",
+          "x": 321,
+          "y": 537,
+          "w": 298,
+          "h": 77,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "glyph_play",
+          "type": "image",
+          "source": "extras/glyph_play.png",
+          "x": 343,
+          "y": 553,
+          "w": 39,
+          "h": 39,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_19",
+          "type": "text",
+          "label": "Play Again",
+          "x": 487.582,
+          "center_y": 572.42,
+          "baseline": 578.9,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 26,
+          "color": "#673323",
+          "width": 133
+        },
+        {
+          "id": "button_normal",
+          "type": "image",
+          "source": "ui/button_normal.png",
+          "x": 657,
+          "y": 537,
+          "w": 298,
+          "h": 77,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "glyph_home",
+          "type": "image",
+          "source": "extras/glyph_home.png",
+          "x": 679,
+          "y": 553,
+          "w": 39,
+          "h": 39,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_22",
+          "type": "text",
+          "label": "Main Menu",
+          "x": 823.582,
+          "center_y": 572.42,
+          "baseline": 581.9,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 26,
+          "color": "#673323",
+          "width": 135
+        }
+      ],
+      "links": [
+        {
+          "title": "Play Again",
+          "to": "03_gameplay",
+          "x": 321,
+          "y": 537,
+          "w": 298,
+          "h": 77
+        },
+        {
+          "title": "Main Menu",
+          "to": "01_main_menu",
+          "x": 657,
+          "y": 537,
+          "w": 298,
+          "h": 77
+        }
+      ]
+    },
+    "06_result_failed": {
+      "objects": [
+        {
+          "id": "bg_gameplay",
+          "type": "image",
+          "source": "environment/bg_gameplay.png",
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 720,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "type": "shade",
+          "opacity": 0.39,
+          "color": "#39160d"
+        },
+        {
+          "id": "result_panel",
+          "type": "image",
+          "source": "ui/result_panel.png",
+          "x": 202,
+          "y": 96,
+          "w": 876,
+          "h": 550,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "header_ribbon",
+          "type": "image",
+          "source": "ui/header_ribbon.png",
+          "x": 363,
+          "y": 43,
+          "w": 554,
+          "h": 110,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_4",
+          "type": "text",
+          "label": "Failed",
+          "x": 640,
+          "center_y": 85.9,
+          "baseline": 98.9,
+          "anchor": "center",
+          "font": "Cooper Black",
+          "size": 38,
+          "color": "#fff7df",
+          "width": 117
+        },
+        {
+          "id": "icon_incorrect",
+          "type": "image",
+          "source": "ui/icon_incorrect.png",
+          "x": 301,
+          "y": 193,
+          "w": 67,
+          "h": 67,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_6",
+          "type": "text",
+          "label": "Try again!",
+          "x": 488,
+          "center_y": 226,
+          "baseline": 234.5,
+          "anchor": "center",
+          "font": "Cooper Black",
+          "size": 35,
+          "color": "#ac4533",
+          "width": 180
+        },
+        {
+          "id": "label_7",
+          "type": "text",
+          "label": "Score",
+          "x": 446,
+          "center_y": 302,
+          "baseline": 311.5,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 26,
+          "color": "#905439",
+          "width": 75
+        },
+        {
+          "id": "label_8",
+          "type": "text",
+          "label": "0",
+          "x": 446,
+          "center_y": 360,
+          "baseline": 378.5,
+          "anchor": "center",
+          "font": "Cooper Black",
+          "size": 67,
+          "color": "#673323",
+          "width": 40
+        },
+        {
+          "id": "label_9",
+          "type": "text",
+          "label": "Lives left",
+          "x": 446,
+          "center_y": 424,
+          "baseline": 433,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 24,
+          "color": "#905439",
+          "width": 104
+        },
+        {
+          "id": "heart_empty",
+          "type": "image",
+          "source": "ui/heart_empty.png",
+          "x": 349,
+          "y": 446,
+          "w": 61,
+          "h": 58,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "heart_empty",
+          "type": "image",
+          "source": "ui/heart_empty.png",
+          "x": 415,
+          "y": 446,
+          "w": 61,
+          "h": 58,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "heart_empty",
+          "type": "image",
+          "source": "ui/heart_empty.png",
+          "x": 481,
+          "y": 446,
+          "w": 61,
+          "h": 58,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "shadow",
+          "type": "image",
+          "source": "extras/shadow.png",
+          "x": 673,
+          "y": 443,
+          "w": 302,
+          "h": 52,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "mouse_chef_sad",
+          "type": "image",
+          "source": "chibi/mouse_chef_sad.png",
+          "x": 657,
+          "y": 150,
+          "w": 325,
+          "h": 325,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_15",
+          "type": "text",
+          "label": "You can do it!",
+          "x": 826,
+          "center_y": 502,
+          "baseline": 510.5,
+          "anchor": "center",
+          "font": "Cooper Black",
+          "size": 25,
+          "color": "#a14a30",
+          "width": 172
+        },
+        {
+          "id": "button_mint",
+          "type": "image",
+          "source": "extras/button_mint.png",
+          "x": 321,
+          "y": 537,
+          "w": 298,
+          "h": 77,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "glyph_play",
+          "type": "image",
+          "source": "extras/glyph_play.png",
+          "x": 343,
+          "y": 553,
+          "w": 39,
+          "h": 39,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_18",
+          "type": "text",
+          "label": "Play Again",
+          "x": 487.582,
+          "center_y": 572.42,
+          "baseline": 578.9,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 26,
+          "color": "#673323",
+          "width": 133
+        },
+        {
+          "id": "button_normal",
+          "type": "image",
+          "source": "ui/button_normal.png",
+          "x": 657,
+          "y": 537,
+          "w": 298,
+          "h": 77,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "glyph_home",
+          "type": "image",
+          "source": "extras/glyph_home.png",
+          "x": 679,
+          "y": 553,
+          "w": 39,
+          "h": 39,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_21",
+          "type": "text",
+          "label": "Main Menu",
+          "x": 823.582,
+          "center_y": 572.42,
+          "baseline": 581.9,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 26,
+          "color": "#673323",
+          "width": 135
+        }
+      ],
+      "links": [
+        {
+          "title": "Play Again",
+          "to": "03_gameplay",
+          "x": 321,
+          "y": 537,
+          "w": 298,
+          "h": 77
+        },
+        {
+          "title": "Main Menu",
+          "to": "01_main_menu",
+          "x": 657,
+          "y": 537,
+          "w": 298,
+          "h": 77
+        }
+      ]
+    },
+    "07_credits": {
+      "objects": [
+        {
+          "id": "bg_main_menu",
+          "type": "image",
+          "source": "environment/bg_main_menu.png",
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 720,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "type": "shade",
+          "opacity": 0.4,
+          "color": "#39160d"
+        },
+        {
+          "id": "result_panel",
+          "type": "image",
+          "source": "ui/result_panel.png",
+          "x": 202,
+          "y": 94,
+          "w": 876,
+          "h": 550,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "header_ribbon",
+          "type": "image",
+          "source": "ui/header_ribbon.png",
+          "x": 363,
+          "y": 40,
+          "w": 554,
+          "h": 110,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_4",
+          "type": "text",
+          "label": "Credits",
+          "x": 640,
+          "center_y": 82.9,
+          "baseline": 95.9,
+          "anchor": "center",
+          "font": "Cooper Black",
+          "size": 38,
+          "color": "#fff7df",
+          "width": 141
+        },
+        {
+          "id": "shadow",
+          "type": "image",
+          "source": "extras/shadow.png",
+          "x": 246,
+          "y": 478,
+          "w": 305,
+          "h": 56,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "mouse_chef_happy",
+          "type": "image",
+          "source": "chibi/mouse_chef_happy.png",
+          "x": 240,
+          "y": 198,
+          "w": 316,
+          "h": 316,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "reward_star",
+          "type": "image",
+          "source": "ui/reward_star.png",
+          "x": 547,
+          "y": 198,
+          "w": 51,
+          "h": 51,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_8",
+          "type": "text",
+          "label": "Xinying",
+          "x": 620,
+          "center_y": 222,
+          "baseline": 229.5,
+          "anchor": "left",
+          "font": "Cooper Black",
+          "size": 31,
+          "color": "#9d3f2e",
+          "width": 125
+        },
+        {
+          "id": "label_9",
+          "type": "text",
+          "label": "Game assets",
+          "x": 620,
+          "center_y": 260,
+          "baseline": 268,
+          "anchor": "left",
+          "font": "Arial Rounded MT Bold",
+          "size": 23,
+          "color": "#673323",
+          "width": 145
+        },
+        {
+          "id": "reward_star",
+          "type": "image",
+          "source": "ui/reward_star.png",
+          "x": 547,
+          "y": 302,
+          "w": 51,
+          "h": 51,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_11",
+          "type": "text",
+          "label": "Frank",
+          "x": 620,
+          "center_y": 326,
+          "baseline": 336.5,
+          "anchor": "left",
+          "font": "Cooper Black",
+          "size": 31,
+          "color": "#9d3f2e",
+          "width": 97
+        },
+        {
+          "id": "label_12",
+          "type": "text",
+          "label": "UI, environment and audio",
+          "x": 620,
+          "center_y": 364,
+          "baseline": 370,
+          "anchor": "left",
+          "font": "Arial Rounded MT Bold",
+          "size": 23,
+          "color": "#673323",
+          "width": 292
+        },
+        {
+          "id": "reward_star",
+          "type": "image",
+          "source": "ui/reward_star.png",
+          "x": 547,
+          "y": 406,
+          "w": 51,
+          "h": 51,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_14",
+          "type": "text",
+          "label": "Hilda",
+          "x": 620,
+          "center_y": 430,
+          "baseline": 440.5,
+          "anchor": "left",
+          "font": "Cooper Black",
+          "size": 31,
+          "color": "#9d3f2e",
+          "width": 85
+        },
+        {
+          "id": "label_15",
+          "type": "text",
+          "label": "Programming and integration",
+          "x": 620,
+          "center_y": 468,
+          "baseline": 473.5,
+          "anchor": "left",
+          "font": "Arial Rounded MT Bold",
+          "size": 23,
+          "color": "#673323",
+          "width": 325
+        },
+        {
+          "id": "button_normal",
+          "type": "image",
+          "source": "ui/button_normal.png",
+          "x": 487,
+          "y": 532,
+          "w": 306,
+          "h": 79,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "glyph_home",
+          "type": "image",
+          "source": "extras/glyph_home.png",
+          "x": 509,
+          "y": 549,
+          "w": 40,
+          "h": 40,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_18",
+          "type": "text",
+          "label": "Main Menu",
+          "x": 658.054,
+          "center_y": 568.34,
+          "baseline": 577.8,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 27,
+          "color": "#673323",
+          "width": 140
+        }
+      ],
+      "links": [
+        {
+          "title": "Main Menu",
+          "to": "01_main_menu",
+          "x": 487,
+          "y": 532,
+          "w": 306,
+          "h": 79
+        }
+      ]
+    },
+    "08_gameplay_optional": {
+      "objects": [
+        {
+          "id": "bg_gameplay",
+          "type": "image",
+          "source": "environment/bg_gameplay.png",
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 720,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "level_panel",
+          "type": "image",
+          "source": "ui/level_panel.png",
+          "x": 32,
+          "y": 19,
+          "w": 162,
+          "h": 74,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_2",
+          "type": "text",
+          "label": "Level 1",
+          "x": 113,
+          "center_y": 52,
+          "baseline": 63,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 30,
+          "color": "#673323",
+          "width": 102
+        },
+        {
+          "id": "lives_panel",
+          "type": "image",
+          "source": "extras/lives_panel.png",
+          "x": 231,
+          "y": 19,
+          "w": 220,
+          "h": 74,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "heart_full",
+          "type": "image",
+          "source": "ui/heart_full.png",
+          "x": 250,
+          "y": 25,
+          "w": 57,
+          "h": 54,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "heart_full",
+          "type": "image",
+          "source": "ui/heart_full.png",
+          "x": 313,
+          "y": 25,
+          "w": 57,
+          "h": 54,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "heart_full",
+          "type": "image",
+          "source": "ui/heart_full.png",
+          "x": 376,
+          "y": 25,
+          "w": 57,
+          "h": 54,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "timer_panel",
+          "type": "image",
+          "source": "ui/timer_panel.png",
+          "x": 530,
+          "y": 19,
+          "w": 218,
+          "h": 78,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "timer_icon",
+          "type": "image",
+          "source": "ui/timer_icon.png",
+          "x": 541,
+          "y": 23,
+          "w": 63,
+          "h": 64,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_9",
+          "type": "text",
+          "label": "00:20",
+          "x": 665,
+          "center_y": 55,
+          "baseline": 66.5,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 32,
+          "color": "#673323",
+          "width": 86
+        },
+        {
+          "id": "score_panel",
+          "type": "image",
+          "source": "ui/score_panel.png",
+          "x": 842,
+          "y": 19,
+          "w": 234,
+          "h": 78,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "reward_star",
+          "type": "image",
+          "source": "ui/reward_star.png",
+          "x": 852,
+          "y": 25,
+          "w": 57,
+          "h": 57,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_12",
+          "type": "text",
+          "label": "Score  0",
+          "x": 983,
+          "center_y": 54,
+          "baseline": 64,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 28,
+          "color": "#673323",
+          "width": 111
+        },
+        {
+          "id": "icon_exit",
+          "type": "image",
+          "source": "ui/icon_exit.png",
+          "x": 1167,
+          "y": 18,
+          "w": 80,
+          "h": 80,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "bear",
+          "type": "image",
+          "source": "reference/bear.png",
+          "x": 92,
+          "y": 142,
+          "w": 341,
+          "h": 341,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "order_bubble",
+          "type": "image",
+          "source": "ui/order_bubble.png",
+          "x": 367,
+          "y": 114,
+          "w": 321,
+          "h": 179,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "burger_order",
+          "type": "image",
+          "source": "chibi/burger_order.png",
+          "x": 383,
+          "y": 143,
+          "w": 98,
+          "h": 98,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_17",
+          "type": "text",
+          "label": "Double Cheese",
+          "x": 576,
+          "center_y": 173,
+          "baseline": 181,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 22,
+          "color": "#673323",
+          "width": 162
+        },
+        {
+          "id": "label_18",
+          "type": "text",
+          "label": "Burger",
+          "x": 576,
+          "center_y": 208,
+          "baseline": 215,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 28,
+          "color": "#673323",
+          "width": 94
+        },
+        {
+          "id": "mouse_chef_happy",
+          "type": "image",
+          "source": "chibi/mouse_chef_happy.png",
+          "x": 939,
+          "y": 111,
+          "w": 334,
+          "h": 334,
+          "mirror": true,
+          "opacity": 1
+        },
+        {
+          "id": "npc_dialogue",
+          "type": "image",
+          "source": "ui/npc_dialogue.png",
+          "x": 696,
+          "y": 161,
+          "w": 254,
+          "h": 140,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_21",
+          "type": "text",
+          "label": "Let’s make a",
+          "x": 823,
+          "center_y": 204,
+          "baseline": 213,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 25,
+          "color": "#673323",
+          "width": 152
+        },
+        {
+          "id": "label_22",
+          "type": "text",
+          "label": "burger!",
+          "x": 823,
+          "center_y": 239,
+          "baseline": 246,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 28,
+          "color": "#673323",
+          "width": 101
+        },
+        {
+          "id": "kitchen_counter",
+          "type": "image",
+          "source": "environment/kitchen_counter.png",
+          "x": 0,
+          "y": 416,
+          "w": 1280,
+          "h": 304,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "patience_bg",
+          "type": "image",
+          "source": "optional/patience_bg.png",
+          "x": 141,
+          "y": 376,
+          "w": 240,
+          "h": 30,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "patience_fill",
+          "type": "image",
+          "source": "optional/patience_fill.png",
+          "x": 141,
+          "y": 376,
+          "w": 240,
+          "h": 30,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "shadow",
+          "type": "image",
+          "source": "extras/shadow.png",
+          "x": 6,
+          "y": 588,
+          "w": 338,
+          "h": 61,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "preparation_plate",
+          "type": "image",
+          "source": "environment/preparation_plate.png",
+          "x": 8,
+          "y": 507,
+          "w": 334,
+          "h": 114,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "ingredient_tray",
+          "type": "image",
+          "source": "environment/ingredient_tray.png",
+          "x": 351,
+          "y": 446,
+          "w": 586,
+          "h": 242,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "contact_1",
+          "type": "image",
+          "source": "extras/shadow.png",
+          "x": 390,
+          "y": 536,
+          "w": 99,
+          "h": 19,
+          "mirror": false,
+          "opacity": 0.58
+        },
+        {
+          "id": "slot_1",
+          "type": "image",
+          "source": "ingredients/bun_top.png",
+          "x": 386,
+          "y": 457,
+          "w": 106,
+          "h": 106,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "contact_2",
+          "type": "image",
+          "source": "extras/shadow.png",
+          "x": 527,
+          "y": 532,
+          "w": 98,
+          "h": 19,
+          "mirror": false,
+          "opacity": 0.58
+        },
+        {
+          "id": "slot_2",
+          "type": "image",
+          "source": "ingredients/bun_bottom.png",
+          "x": 523,
+          "y": 457,
+          "w": 106,
+          "h": 106,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "contact_3",
+          "type": "image",
+          "source": "extras/shadow.png",
+          "x": 663,
+          "y": 535,
+          "w": 97,
+          "h": 19,
+          "mirror": false,
+          "opacity": 0.58
+        },
+        {
+          "id": "slot_3",
+          "type": "image",
+          "source": "ingredients/beef_patty.png",
+          "x": 659,
+          "y": 458,
+          "w": 104,
+          "h": 104,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "contact_4",
+          "type": "image",
+          "source": "extras/shadow.png",
+          "x": 808,
+          "y": 536,
+          "w": 81,
+          "h": 19,
+          "mirror": false,
+          "opacity": 0.58
+        },
+        {
+          "id": "slot_4",
+          "type": "image",
+          "source": "ingredients/cheese.png",
+          "x": 799,
+          "y": 461,
+          "w": 98,
+          "h": 98,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "contact_5",
+          "type": "image",
+          "source": "extras/shadow.png",
+          "x": 394,
+          "y": 639,
+          "w": 90,
+          "h": 19,
+          "mirror": false,
+          "opacity": 0.58
+        },
+        {
+          "id": "slot_5",
+          "type": "image",
+          "source": "ingredients/lettuce.png",
+          "x": 390,
+          "y": 563,
+          "w": 99,
+          "h": 99,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "contact_6",
+          "type": "image",
+          "source": "extras/shadow.png",
+          "x": 532,
+          "y": 639,
+          "w": 89,
+          "h": 19,
+          "mirror": false,
+          "opacity": 0.58
+        },
+        {
+          "id": "slot_6",
+          "type": "image",
+          "source": "ingredients/tomato.png",
+          "x": 527,
+          "y": 563,
+          "w": 99,
+          "h": 99,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "contact_7",
+          "type": "image",
+          "source": "extras/shadow.png",
+          "x": 662,
+          "y": 639,
+          "w": 98,
+          "h": 19,
+          "mirror": false,
+          "opacity": 0.58
+        },
+        {
+          "id": "slot_7",
+          "type": "image",
+          "source": "ingredients/onion.png",
+          "x": 658,
+          "y": 559,
+          "w": 107,
+          "h": 107,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "contact_8",
+          "type": "image",
+          "source": "extras/shadow.png",
+          "x": 818,
+          "y": 644,
+          "w": 61,
+          "h": 19,
+          "mirror": false,
+          "opacity": 0.58
+        },
+        {
+          "id": "slot_8",
+          "type": "image",
+          "source": "ingredients/ice_cream_scoop.png",
+          "x": 806,
+          "y": 570,
+          "w": 85,
+          "h": 85,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "button_mint",
+          "type": "image",
+          "source": "extras/button_mint.png",
+          "x": 960,
+          "y": 472,
+          "w": 293,
+          "h": 88,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "glyph_serve",
+          "type": "image",
+          "source": "extras/glyph_serve.png",
+          "x": 981,
+          "y": 490,
+          "w": 45,
+          "h": 45,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_47",
+          "type": "text",
+          "label": "Serve",
+          "x": 1123.787,
+          "center_y": 512.48,
+          "baseline": 524.5,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 33,
+          "color": "#673323",
+          "width": 93
+        },
+        {
+          "id": "button_normal",
+          "type": "image",
+          "source": "ui/button_normal.png",
+          "x": 960,
+          "y": 578,
+          "w": 293,
+          "h": 82,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "glyph_undo",
+          "type": "image",
+          "source": "extras/glyph_undo.png",
+          "x": 981,
+          "y": 595,
+          "w": 42,
+          "h": 42,
+          "mirror": false,
+          "opacity": 1
+        },
+        {
+          "id": "label_50",
+          "type": "text",
+          "label": "Remove",
+          "x": 1123.787,
+          "center_y": 615.72,
+          "baseline": 625.7,
+          "anchor": "center",
+          "font": "Arial Rounded MT Bold",
+          "size": 29,
+          "color": "#673323",
+          "width": 113
+        }
+      ],
+      "links": [
+        {
+          "title": "Exit to menu",
+          "to": "01_main_menu",
+          "x": 1167,
+          "y": 18,
+          "w": 80,
+          "h": 80
+        },
+        {
+          "title": "Serve",
+          "to": "04_food_completion",
+          "x": 960,
+          "y": 472,
+          "w": 293,
+          "h": 88
+        }
+      ]
+    }
+  }
+}

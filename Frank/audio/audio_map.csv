@@ -1,0 +1,8 @@
+﻿source_wav,target,seconds,usage_cn,source_bytes,source,status
+music-40s-a527f7f64283.wav,bgm.ogg,40,循环背景音乐,7680044,OpenAI Sound,Generated - WAV not included
+music-0.5s-b94638578740.wav,sfx_click.wav,0.5,点击按钮,96044,OpenAI Sound,Generated - WAV not included
+music-0.6s-db0ecbc5371b.wav,sfx_select.wav,0.6,选择食材,115244,OpenAI Sound,Generated - WAV not included
+music-1.3s-fbaac0808557.wav,sfx_correct.wav,1.3,订单正确,249644,OpenAI Sound,Generated - WAV not included
+music-0.9s-ff170f2f1f71.wav,sfx_incorrect.wav,0.9,订单错误,172844,OpenAI Sound,Generated - WAV not included
+music-1.3s-9cd36c664441.wav,sfx_warning.wav,1.3,倒计时警告,249644,OpenAI Sound,Generated - WAV not included
+music-2.3s-64c0c538f418.wav,sfx_reward.wav,2.3,解锁奖励,441644,OpenAI Sound,Generated - WAV not included

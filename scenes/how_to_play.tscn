@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://dfsvdskbdaqgc"]
+
+[ext_resource type="Script" uid="uid://fmaeficj3xxm" path="res://scenes/how_to_play.gd" id="1_88ieg"]
+[ext_resource type="Texture2D" uid="uid://cgkph3sw8onfm" path="res://Frank/mockups/02_how_to_play.png" id="1_d4i75"]
+
+[node name="HowToPlay" type="Control" unique_id=634051563]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_88ieg")
+
+[node name="Instruction" type="TextureRect" parent="." unique_id=390157699]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("1_d4i75")
+expand_mode = 1
+
+[node name="MainMenu" type="Button" parent="." unique_id=667462953]
+self_modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 316.0
+offset_top = 514.0
+offset_right = 616.0
+offset_bottom = 574.0
+flat = true
+
+[node name="StartGame" type="Button" parent="." unique_id=436446033]
+self_modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 663.0
+offset_top = 516.0
+offset_right = 963.0
+offset_bottom = 576.0
+flat = true

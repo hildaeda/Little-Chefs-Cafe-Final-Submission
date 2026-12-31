@@ -1,0 +1,9 @@
+﻿slot,ingredient,production_name,sprite_path,screen_x,screen_y,tray_x,tray_y,hit_width,hit_height,sprite_screen_x,sprite_screen_y,sprite_width,sprite_height
+1,Top bun,bun_top.png,ingredients/bun_top.png,367,461,16,15,132,99,386,457,106,106
+2,Bottom bun,bun_bottom.png,ingredients/bun_bottom.png,508,461,157,15,132,99,523,457,106,106
+3,Beef patty,beef_patty.png,ingredients/beef_patty.png,649,461,298,15,132,99,659,458,104,104
+4,Cheese,cheese.png,ingredients/cheese.png,790,461,439,15,132,99,799,461,98,98
+5,Lettuce,lettuce.png,ingredients/lettuce.png,367,568,16,122,132,99,390,563,99,99
+6,Tomato,tomato.png,ingredients/tomato.png,508,568,157,122,132,99,527,563,99,99
+7,Onion,onion.png,ingredients/onion.png,649,568,298,122,132,99,658,559,107,107
+8,Ice cream scoop (distractor),ice_cream_scoop.png,ingredients/ice_cream_scoop.png,790,568,439,122,132,99,806,570,85,85

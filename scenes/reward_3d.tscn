@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cxjfc84s8lvx6"]
+
+[ext_resource type="Script" uid="uid://3xo7aafk7ab8" path="res://scenes/reward_3d.gd" id="1_abiil"]
+[ext_resource type="PackedScene" uid="uid://hq6egnw58q2e" path="res://Frank/MoonRabbit amend.glb" id="1_vxkqh"]
+
+[node name="Reward3D" type="Node3D" unique_id=48193397]
+script = ExtResource("1_abiil")
+
+[node name="MoonRabbit amend" parent="." unique_id=2074482981 instance=ExtResource("1_vxkqh")]
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1272968258]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 7)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=81423649]
+transform = Transform3D(0.8660254, -0.25, 0.4330127, 0, 0.8660254, 0.5, -0.5, -0.4330127, 0.75, 0, 0, 0)
+light_energy = 0.7
+
+[node name="FillLight" type="DirectionalLight3D" parent="." unique_id=2082239107]
+transform = Transform3D(-0.08715559, 0.25783417, -0.9622502, 0, 0.9659258, 0.25881904, 0.9961947, 0.022557527, -0.08418583, 0, 0, 0)
